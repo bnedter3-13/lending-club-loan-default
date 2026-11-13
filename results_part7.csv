@@ -1,0 +1,5 @@
+threshold,accuracy,precision,recall,f1,cost,model,variant,rule,roc_auc
+0.5,0.8908,0.9324,0.478,0.632,67788,LightGBM Part 7,with_zip,default 0.5,0.9105
+0.32,0.8748,0.697,0.6396,0.6671,53317,LightGBM Part 7,with_zip,best F1,0.9105
+0.51,0.8907,0.9407,0.4724,0.629,68378,LightGBM Part 7,with_zip,best accuracy,0.9105
+0.16,0.7672,0.4513,0.8657,0.5933,44191,LightGBM Part 7,with_zip,best cost,0.9105
